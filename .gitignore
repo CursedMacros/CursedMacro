@@ -1,0 +1,8 @@
+# Personal settings (contain your recorded routes)
+settings.ini
+
+# Your own macros
+macros/
+
+# Built packages
+*.zip
